@@ -108,3 +108,11 @@
   --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(217, 81, 143, 0.25);
   --bs-accordion-btn-focus-border-color: #d9518f;
 }
+
+.my-sm-card{
+  min-width: 350px;
+}
+
+*{
+  font-family: "Shirkhand", serif;
+}

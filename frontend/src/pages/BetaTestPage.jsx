@@ -153,24 +153,24 @@ export function BetaTestPage() {
     </div>
     <div className="container-fluid">
       <div className='row'>
-        <div className='col'>
+        <div className='col px-0'>
           <Timer serverDay={serverDay} serverTime={serverTime} timeZone={timezone} now={now} changeTimeZone={changeTimeZone} changeFollowingAmount={setAmount} amount={amount} />
         </div>
       </div>
       <div className='row'>
-        <div className="col"></div>
-        <div className="col-11">
-          <div className="row">
-            <div className='col px-3'>
+        <div className="col px-0"></div>
+        <div className="col-11 px-0">
+          <div className="row d-flex justify-content-center">
+            <div className='col-8 col-lg col-xl-5 col-xxl-4 px-0 px-lg-3 my-sm-card'>
               {nextRace && <Upcomming output="nextFirst" onNav={onNavClick} raceList={[nextRace]} signupStatus={signupStatus} />}
               {/* <Controls /> */}
             </div>
-            <div className='col px-3'>
+            <div className='col-8 col-lg col-xl-5 col-xxl-4 px-0 px-lg-3 my-sm-card'>
               <Upcomming output="nextRaces" onNav={onNavClick} raceList={followingRaces} />
             </div>
           </div>
         </div>
-        <div className="col"></div>
+        <div className="col px-0"></div>
       </div>
 
       {locationModalOpen && (<RaceLocationModal race={selectedRace} onClose={() => setLocationModalOpen(false)} />)}
