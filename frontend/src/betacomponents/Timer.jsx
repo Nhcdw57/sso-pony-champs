@@ -10,8 +10,8 @@ export function Timer({ serverDay, serverTime, now, timeZone, changeTimeZone, ch
           <div className="col-8 px-0 my-2">
             <div className="flex-column justify-content-center align-items-center">
 
-              <h1 className='text-center'>{serverDay.format(now)}:</h1>
-              <h1 className='text-center'>{serverTime.format(now)}</h1>
+              <h1 className='text-center my-font'>{serverDay.format(now)}:</h1>
+              <h1 className='text-center my-font'>{serverTime.format(now)}</h1>
             </div>
           </div>
           <div className="col-2 px-0 d-flex align-items-end justify-content-center">
@@ -25,7 +25,7 @@ export function Timer({ serverDay, serverTime, now, timeZone, changeTimeZone, ch
             </button>
           </div>
           <div className="card-footer text-body-secondary d-flex justify-content-center">
-            <span className="text-center"> {`Server Timezone: ${timeZone}`} </span>
+            <span className="text-center my-font-secondary"> {`Server Timezone: ${timeZone}`} </span>
           </div>
           
           <div className="pt-4 mt-1 card-footer collapse" id="controls">

@@ -21,6 +21,7 @@
 .my-btn{
   box-shadow: 0 2px 5px rgba(0,0,0,0.5);
   background: #e63ea5;
+  font-family: "Mali", serif;
   color: white;
 }
 
@@ -113,6 +114,12 @@
   min-width: 350px;
 }
 
-*{
-  font-family: "Shirkhand", serif;
+.my-font {
+  font-family: "Shrikhand", serif;
+  color:#752461
+}
+
+.my-font-secondary{
+  font-family: "Mali", serif;
+  color:#752461
 }

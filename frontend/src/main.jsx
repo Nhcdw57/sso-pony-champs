@@ -4,6 +4,8 @@ import './index.css'
 import { AudioProvider } from "./hooks/AudioContext.jsx"
 import { App } from './App.jsx'
 import { BrowserRouter } from 'react-router-dom'
+import "@fontsource/shrikhand";
+import "@fontsource/mali";
 
 
 

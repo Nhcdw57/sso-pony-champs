@@ -82,25 +82,25 @@ export function Controls({ timeZone, changeTimeZone, changeFollowingAmount, amou
             <div className="accordion-item my-shad" style={{ backgroundColor: "pink" }}>
               <h2 className="accordion-header">
                 <button className="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                  <h5>Volume & Sounds</h5>
+                  <h5 className="my-font-secondary">Volume & Sounds</h5>
                 </button>
               </h2>
               <div id="collapseOne" className="accordion-collapse collapse show" data-bs-parent="#settingsAccordion">
                 <div className="accordion-body">
-                  <label className="form-label fs-3 fw-bold">Volume: {volume}</label>
+                  <label className="form-label fs-3 my-font">Volume: {volume}</label>
                   <input type="range" className="form-range volume-range" id="volumeC" value={volume} min={0} max={100} onChange={volumeAdjust} />
                   <button type="button" className="btn mb-3 mx-2 my-btn" onClick={() => play("raceStart")}>Test Race Start Alarm</button>
                   <button type="button" className="btn mb-3 mx-2 my-btn" onClick={() => play("signUpStart")}>Test Sign Up Start Alarm</button>
-                  <button type="button" className="btn mb-3 mx-2 my-btn" onClick={stopCurrentSound}>Stop the Currently Playing Alarms</button>
-                  <div className="form-check">
+                  <button type="button" className="btn mb-4 mx-2 my-btn" onClick={stopCurrentSound}>Stop the Currently Playing Alarms</button>
+                  <div className="form-check my-3">
                     <input className="form-check-input my-check my-shad" type="checkbox" value="" id="checkRaceStart" ref={raceStartCheckboxRef} checked={raceSoundOn} onChange={muteToggle} />
-                    <label className="form-check-label fs-6 fw-bold">
+                    <label className="form-check-label fs-6 fw-bold my-font-secondary">
                       Notify me when the race starts
                     </label>
                   </div>
                   <div className="form-check">
                     <input className="form-check-input my-check my-shad" type="checkbox" value="" id="checkSignUp" ref={signUpCheckboxRef} checked={signupSoundOn} onChange={muteToggle} />
-                    <label className="form-check-label fs-6 fw-bold">
+                    <label className="form-check-label fs-6 fw-bold my-font-secondary">
                       Notify me when signing up for the race is available
                     </label>
                   </div>
@@ -110,15 +110,15 @@ export function Controls({ timeZone, changeTimeZone, changeFollowingAmount, amou
             <div className="accordion-item my-shad" style={{ backgroundColor: "pink" }}>
               <h2 className="accordion-header">
                 <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                  <h5>Server Timezone Selection</h5>
+                  <h5 className="my-font-secondary">Server Timezone Selection</h5>
                 </button>
               </h2>
               <div id="collapseTwo" className="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
                 <div className="accordion-body">
-                  <div className="mb-3">Unsure what timezone your server is in? <Link to={"https://www.starstable.com/server-status"} target="_blank">Check the SSO Server Status page!</Link>
+                  <div className="mb-3 my-font-secondary">Unsure what timezone your server is in? <Link to={"https://www.starstable.com/server-status"} target="_blank">Check the SSO Server Status page!</Link>
                   </div>
 
-                  <select className="form-select my-shad" value={timeZone} onChange={(event) => changeTimeZone(event.target.value)}>
+                  <select className="form-select my-shad my-font-secondary" value={timeZone} onChange={(event) => changeTimeZone(event.target.value)}>
                     {SERVER_TIMEZONES.sort().map((tz) => (
                       <option key={tz} value={tz.replaceAll(" ","_")}>
                         {tz.replaceAll("_"," ")}
@@ -131,15 +131,15 @@ export function Controls({ timeZone, changeTimeZone, changeFollowingAmount, amou
             <div className="accordion-item my-shad" style={{ backgroundColor: "pink" }}>
               <h2 className="accordion-header">
                 <button className="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                  <h5>Other</h5>
+                  <h5 className="my-font-secondary">Other</h5>
                 </button>
               </h2>
               <div id="collapseThree" className="accordion-collapse collapse" data-bs-parent="#settingsAccordion">
                 <div className="accordion-body">
-                  <div className="mb-3">Amount of Following Races to display:
+                  <div className="mb-3 my-font-secondary">Amount of Following Races to display:
                   </div>
 
-                  <select className="form-select my-shad" value={amount} onChange={(event) => changeFollowingAmount(event.target.value)}>
+                  <select className="form-select my-shad my-font-secondary" value={amount} onChange={(event) => changeFollowingAmount(event.target.value)}>
                     {new Array(23).fill(null).map((tz, index) => (
                       <option key={index + 2} value={index + 2}>
                         {index + 1}
