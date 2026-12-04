@@ -19,7 +19,7 @@ export default function Navbar() {
                                 Other tools
                             </button>
                             <ul className="dropdown-menu">
-                                <li><Link to={'/beta'} className="dropdown-item">Beta Page</Link></li>
+                                <li><Link to={'/prototype'} className="dropdown-item">Prototype Page</Link></li>
                                 <li><hr className="dropdown-divider" /></li>
                                 <li><p className="dropdown-item">Coming Soon:</p></li>
                                 <li><hr className="dropdown-divider" /></li>
@@ -33,4 +33,5 @@ export default function Navbar() {
                 </div>
             </div>
         </nav>
-)}
+    )
+}
