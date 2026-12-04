@@ -6,6 +6,8 @@ import { Upcomming } from "../betacomponents/Upcomming";
 import { Controls } from "../betacomponents/Controls";
 import placeholder from "../assets/placeholder.png";
 import { RaceLocationModal } from "../betacomponents/RaceLocationModal";
+import { findNextRaces } from "../lib/schedule";
+import { RACEDATA } from "../data/races";
 
 export function BetaTestPage() {
   const TIMEZONE_STORAGE_KEY = "ssoPonyChamps.timezone";
@@ -52,7 +54,7 @@ export function BetaTestPage() {
 
   const signupStatus = calcSignups();
 
-  async function fetchRaces() {
+  async function fetchRacesInDB() {
     const params = new URLSearchParams({
       amount: amount,
       timezone: timezone
@@ -62,6 +64,12 @@ export function BetaTestPage() {
     if (response.ok) {
       setNextRaces(nextRacesData["nextRaces"])
     }
+
+  }
+
+  function fetchRaces() {
+    const nextRacesData = findNextRaces(new Date(), 18, RACEDATA, serverDay);
+    setNextRaces(nextRacesData)
 
   }
 
