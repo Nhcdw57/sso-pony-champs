@@ -10,8 +10,8 @@ export function Timer({ serverDay, serverTime, now, timeZone, changeTimeZone, ch
           <div className="col-8 px-0 my-2">
             <div className="flex-column justify-content-center align-items-center">
 
-              <h1 className='text-center my-font'>{serverDay.format(now)}:</h1>
-              <h1 className='text-center my-font'>{serverTime.format(now)}</h1>
+              <h1 className='text-center text-nowrap my-font'>{serverDay.format(now)}:</h1>
+              <h1 className='text-center text-nowrap my-font'>{serverTime.format(now)}</h1>
             </div>
           </div>
           <div className="col-2 px-0 d-flex align-items-end justify-content-center">

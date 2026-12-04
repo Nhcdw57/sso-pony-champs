@@ -111,7 +111,7 @@
 }
 
 .my-sm-card{
-  min-width: 350px;
+  min-width: 320px;
 }
 
 .my-font {
@@ -176,5 +176,11 @@
   50% {
     transform: scale(1.1);
     filter: drop-shadow(0 0 0.45rem rgb(255, 255, 255));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .following-races-frame {
+    width: calc(100% - 12px);
   }
 }
